@@ -4,7 +4,9 @@ An original alpine arcade game by **Samer Tallauze**. Race across three sectors,
 
 ## Play
 
-Production deployment will be linked here after provisioning.
+**[Play Frostline: Beacon Run on Vercel →](https://cold-meridian.vercel.app)**
+
+[Production project dashboard](https://vercel.com/samertalls-projects/cold-meridian) · [Source repository](https://github.com/samertall/cold-meridian)
 
 ## Controls
 
